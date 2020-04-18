@@ -1,0 +1,2 @@
+One of the conceptual design for the robotic arm is this
+https://mail.google.com/mail/u/0?ui=2&ik=6569409c2e&attid=0.1&permmsgid=msg-f:1664293376180926829&th=1718c202014cb96d&view=fimg&realattid=1718c1faf4483ce83d81&disp=thd&attbid=ANGjdJ_MdcAwqSQ6Xx-0DMaBKFN5esutNbqk6twoJtil9Y9h5X8zeIZLlNTGO497wlqgx4okLCbmjfCoZssIANU-alp6yMUTceT1ZAOW7mE4ZRA2OTaAClqWm1kVU50&ats=2524608000000&sz=w1036-h518
